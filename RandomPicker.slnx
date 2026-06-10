@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RandomPicker.App/RandomPicker.App.csproj" />
+  <Project Path="RandomPicker.Core/RandomPicker.Core.csproj" />
+  <Project Path="RandomPicker.Infrastructure/RandomPicker.Infrastructure.csproj" />
+  <Project Path="RandomPicker.Tests/RandomPicker.Tests.csproj" />
+</Solution>
