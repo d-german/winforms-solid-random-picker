@@ -87,7 +87,7 @@ sequenceDiagram
     actor User
     participant Form as MainForm
     participant Presenter as PickerPresenter
-    participant Selector as IStrategySelector&lt;T&gt;
+    participant Selector as StrategySelector
     participant Strategy as ISelectionStrategy
 
     User->>Form: Changes ComboBox to "RoundRobin"
